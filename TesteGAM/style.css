@@ -1,0 +1,373 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --a-color: #9AAFBB;
+    --b-color: #04BFAD;
+    --c-color: #038C8C;
+    --d-color: #0367A6;
+    --e-color: #1B0140;
+    --text-color: #1e1e1e;
+    
+    --success-color-bg: #BEF1CC;
+    --success-color-text: #08844F;
+    --success-color-title: #022212;
+    --success-color-bd-left: #02C002;
+
+    --error-color-bg: #FFA6A6;
+    --error-color-text: #FF3C3C;
+    --error-color-title: #620000;
+    --error-color-bd-left: #FF2323;
+
+    --font-titulo: "Raleway", sans-serif;
+    --font-text: "Montserrat", sans-serif;
+    --font-serif: "Noto Serif", serif;
+    --font-popup: "Roboto Serif", serif;
+
+    --sombra-input: 2px 4px 4px rgba(0, 0, 0, 0.250);
+}
+
+
+body{
+    font-family: var(--font-text);
+    background-color: var(--a-color);
+    color: var(--text-color);
+}
+
+h1{
+    text-align: center;
+    margin: 30px auto;
+    font: normal 700 48px var(--font-titulo);
+}
+
+#configs{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#configs > .addAtleta{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#configs > .addAtleta .content-individual{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin: 20px auto;
+}
+
+hr{
+    height: 755px;
+    width: 8px;
+    background-color: var(--e-color);
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    margin: auto 20px;
+}
+
+.input-box label{font-weight: 600;}
+
+#configs > .addAtleta .content-individual .input-box{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0 15px;
+}
+
+#configs > .addAtleta .content-individual #btn, .content-list #btnLista, .content-time #btn2, .content-quadra #btnSortearQuadras{
+    margin: 15px;
+    border: none;
+    border-radius: 10px;
+    height: 50px;
+    background-color: var(--e-color);
+    color: #fff;
+    font: normal 600 15px var(--font-text);
+    transition: all 0.3s ease;
+}
+
+#configs > .addAtleta .content-individual #btn:hover, .content-list #btnLista:hover, .content-time #btn2:hover, .content-quadra #btnSortearQuadras:hover{
+    /* transform: scale(1.05) rotate(0deg) translate(0px, -5px) skewX(0deg); */
+    box-shadow: 0 15px 20px rgba(0, 0, 0, 0.3);
+    opacity: 1;
+    filter: brightness(1);
+    background-color: #667eea;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+
+.input-box input, .input-box select{
+    width: 250px;
+    height: 35px;
+    border: none;
+    border-radius: 5px;
+    box-shadow: var(--sombra-input);
+    padding-left: 10px;
+}
+
+.input-box input:focus, .content-list .input-box textarea, .input-box select:focus{
+    outline: none;
+}
+
+.input-box select{
+    appearance: none;
+    text-align: center;
+    cursor: pointer;
+    font-family: var(--font-serif);
+    font-weight: 500;
+}
+
+.content-list{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    align-self: flex-start;
+    margin: 5px auto;
+    width: 96%;
+}
+
+.content-list .input-box{
+    display: flex;
+    flex-direction: column;
+    align-self: flex-start;
+    width: 100%;
+}
+
+.content-list .input-box textarea{
+    font-family: var(--font-text);
+    letter-spacing: 1px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: var(--sombra-input);
+    height: 430px;
+    width: 100%;
+    padding: 10px;
+}
+
+.content-list #btnLista{
+    padding: 10px;
+    align-self: flex-start;
+    width: 30%;
+    margin-left: 0;
+}
+
+.configTime{
+    align-items: center;
+    align-self: flex-start;
+    width: 100%;
+}
+
+.configTime h2{
+    text-align: center;
+    margin: 0 auto;
+}
+
+.content-time, .content-quadra{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.content-time .input-box, .content-quadra .input-box{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin: 20px auto;
+    gap: 10px;
+    width: 90%;
+}
+
+.content-time .input-box input, .content-quadra .input-box input{
+    width: 100%;
+}
+
+.content-time .input-box label, .content-quadra .input-box label{
+    align-self: flex-start;
+}
+
+.content-time #btn2{
+    margin: 0 auto;
+    width: 30%;
+}
+
+.content-quadra #btnSortearQuadras{
+    width: 40%;
+}
+
+#dadosList{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background: linear-gradient(0deg, var(--e-color), #a15eff);
+    height: 248px;
+    color: #fff;
+    font: normal 500 40px var(--font-serif);
+}
+
+#dadosList > div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+#dadosList .dados{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#res{
+    margin-top: 20px;
+}
+
+#res > .titleSorteio{
+    text-align: center;
+    font-size: 40px;
+}
+
+#res #st{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: linear-gradient(180deg, #d5eaf6, #6d8898);
+    height: 250px;
+    width: 250px;
+    margin: 20px 0;
+    border-radius: 20px;
+    box-shadow: inset 0px 0px 10px rgba(121, 189, 229, 0.850);
+}
+
+.card .titleCard{
+    font-size: 20px;
+    letter-spacing: 1.5px;
+}
+
+.card ul{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    list-style: none;
+}
+
+.popupSuccess, .popupError{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 20px;
+    position: fixed;
+    overflow: hidden;
+    top: 10px;
+    right: 10px;
+    background-color: var(--success-color-bg);
+    /* padding: 10px 10px 0 10px; */
+    border-left: 10px solid var(--success-color-bd-left);
+    animation: slide-out-bck-top 0.5s cubic-bezier(0.550, 0.085, 0.680, 0.530) 3s both;
+}
+
+.popupError{
+    background-color: var(--error-color-bg);
+    border-color: var(--error-color-bd-left);
+}
+
+.popupSuccess .iconSuccess, .popupError .iconError{
+    display: block;
+    background: url('assets/Icone\ Check.svg');
+    width: 45px;
+    height: 45px;
+    margin: 0 20px;
+    color: var(--success-color-bd-left);
+}
+
+.popupError .iconError{
+    background: url('assets/Icone\ Check\ \(1\).svg');
+}
+
+.popupSuccess .textSuccess, .popupError .textError{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-family: var(--font-popup);
+    letter-spacing: 1.5px;
+    margin: 10px;
+}
+
+.popupSuccess .textSuccess h1, .popupError .textError h1{
+    font-family: var(--font-popup);
+    font-size: 20px;
+    font-weight: 500;
+    margin: 0;
+    color: var(--success-color-title);
+}
+
+.popupError .textError h1{
+    color: var(--error-color-title);
+    text-align: left;
+}
+
+.popupSuccess .textSuccess p, .popupError .textError p{
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--success-color-text);
+}
+
+.popupError .textError p{
+    color: var(--error-color-text);
+    font-weight: 600;
+}
+
+.popupSuccess .progress-bar, .popupError .progress-bar{
+    position: absolute;
+    bottom: 0;
+    display: block;
+    width: 100%;
+    height: 5px;
+    background-color: var(--success-color-bd-left);
+    animation: slide-in 3s forwards;
+}
+
+.popupError .progress-bar{
+    background-color: var(--error-color-bd-left);
+}
+
+@keyframes slide-in{
+    0%{
+        transform: translateX(0%);
+    }
+
+    100%{
+        transform: translateX(100%);
+    }
+}
+
+@keyframes slide-out-bck-top {
+  0% {
+    transform: translateZ(1) translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateZ(-1100px) translateY(-1000px);
+    opacity: 0;
+  }
+}

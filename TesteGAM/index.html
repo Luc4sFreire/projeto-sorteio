@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorteador de Times</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+<body>
+    <h1>Sorteador de Times</h1>
+    <div id="configs">
+        <div class="addAtleta">
+                <h2>Lista de Atletas</h2>
+                <div class="content-individual">
+                    <div class="input-box">
+                        <label for="atleta">Atleta</label>
+                        <input type="text" name="atleta" id="atleta">
+                    </div>
+                    <div class="input-box">
+                        <label for="gen">Gênero</label>
+                        <select name="gen" id="gen">
+                            <option value="#">-- Selecione um gênero --</option>
+                            <option value="M">Masculino</option>
+                            <option value="F">Feminino</option>
+                        </select>
+                    </div>
+                    <div class="input-box">
+                        <label for="nivel">Nível</label>
+                        <select name="nivel" id="nivel">
+                            <option value="#">-- Selecione o nível --</option>
+                            <option value="e">1</option>
+                            <option value="d">2</option>
+                            <option value="c">3</option>
+                            <option value="b">4</option>
+                            <option value="a">5</option>
+                        </select>
+                    </div>
+                    <input type="submit" value="Adicionar" id="btn">
+                </div>
+                <br>
+                <div class="content-list">
+                    <div class="input-box">
+                        <label>Ou adicione uma lista (um atleta por linha no formato: Nome, Gênero, Nível):</label><br>
+                        <textarea id="listaAtletas" rows="5" cols="50"></textarea>
+                    </div><br>
+                    <button id="btnLista">Adicionar Lista</button>
+                </div>
+            </div>
+            <hr>
+            <div class="configTime">
+                <h2>Configurações do <br>Sorteio</h2>
+                <div class="content-time">
+                    <div class="input-box">
+                        <label for="numTime">Número de times: </label>
+                        <input type="number" name="numTime" id="numTime">
+                    </div>
+                    <div class="input-box">
+                        <label for="numAT">Número de atletas por time: </label>
+                        <input type="number" name="numAT" id="numAT">
+                    </div>
+                    <input type="submit" value="Sortear" id="btn2">
+                </div>
+                <div class="content-quadra">
+                    <div class="input-box">
+                        <label for="numQuadras">Número de quadras:</label>
+                        <input type="number" id="numQuadras" min="1">
+                    </div>
+                    <button id="btnSortearQuadras">Sortear Quadras</button>
+                </div>
+            </div>
+    </div>
+    <div id="dadosList"></div>
+    <div id="res"></div>
+    <div id="resultadoQuadras"></div>
+
+    <script src="index.js"></script>
+</body>
+</html>
